@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440">
+<style>
+text{fill:#17201d;font-family:Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:14px}
+.chip{fill:#f3f6f4;stroke:#17201d;stroke-width:2}
+.mod{fill:#ffffff;stroke:#586661;stroke-width:1.5}
+text.b{font-weight:bold;font-size:15px}
+text.tm{fill:#586661;font-size:12.5px}
+text.pin{font-size:13.5px;fill:#0a6b57;font-weight:bold}
+text.port{font-size:13px;fill:#0a6b57}
+.w{stroke-width:2.5;fill:none;stroke-linecap:round}
+.ble{stroke:#2563c9}.mot{stroke:#b8620a}.us{stroke:#0e7f90}.srv{stroke:#8446b8}.fl{stroke:#b0275f}.pr{stroke:#1c8a4a}.bz{stroke:#b8620a}.rgb{stroke:#b0275f}.wt{stroke:#2563c9}
+.pos{stroke:#c62f26}.gnd{stroke:#17201d}
+.dot{fill:#17201d}
+.res{fill:#f3f6f4;stroke:#586661;stroke-width:1.2}
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+  <!-- pil -->
+  <rect class="mod" x="30" y="50" width="200" height="90" rx="8"/>
+  <text class="b" x="46" y="82">6×AA battery holder</text>
+  <text class="tm" x="46" y="104">9V · with switch</text>
+  <line class="w pos" x1="230" y1="80" x2="330" y2="80"/><text class="tm" x="236" y="72">+ red</text>
+  <line class="w gnd" x1="230" y1="118" x2="330" y2="118"/><text class="tm" x="236" y="136">− black</text>
+  <!-- L298N -->
+  <rect class="mod" x="330" y="30" width="240" height="150" rx="8"/>
+  <text class="b" x="346" y="58">L298N</text>
+  <text class="port" x="346" y="84">+12V</text>
+  <text class="port" x="346" y="122">GND</text>
+  <text class="tm" x="346" y="160">5V terminal: empty</text>
+  <line class="w mot" x1="570" y1="80" x2="680" y2="80"/><text class="tm" x="582" y="72">OUT1–OUT4</text>
+  <rect class="mod" x="680" y="50" width="270" height="60" rx="8"/>
+  <text class="b" x="696" y="76">4 DC motor</text><text class="tm" x="696" y="96">left 2 + right 2 (parallel)</text>
+  <!-- ortak GND -->
+  <line class="w gnd" x1="450" y1="180" x2="450" y2="250"/>
+  <text class="tm" x="462" y="220">common GND: required</text>
+  <!-- Uno -->
+  <rect class="mod" x="330" y="250" width="240" height="150" rx="8"/>
+  <text class="b" x="346" y="278">Arduino Uno + shield</text>
+  <text class="port" x="346" y="310">DC jack / USB</text>
+  <text class="port" x="346" y="344">GND</text>
+  <text class="port" x="470" y="310">5V</text>
+  <text class="port" x="470" y="344">GND</text>
+  <!-- powerbank -->
+  <rect class="mod" x="30" y="270" width="200" height="90" rx="8"/>
+  <text class="b" x="46" y="302">9V battery</text>
+  <text class="tm" x="46" y="324">DC jack clip</text>
+  <text class="tm" x="46" y="342">or power bank (USB)</text>
+  <line class="w pos" x1="230" y1="315" x2="330" y2="315"/>
+  <!-- 5V hattı -->
+  <line class="w pos" x1="570" y1="300" x2="680" y2="300"/>
+  <line class="w gnd" x1="570" y1="340" x2="680" y2="340"/>
+  <rect class="mod" x="680" y="260" width="300" height="130" rx="8"/>
+  <text class="b" x="696" y="288">5V and GND rail</text>
+  <text class="tm" x="696" y="312">servo (+470 µF), HC-06,</text>
+  <text class="tm" x="696" y="330">HC-SR04, flame, PIR, water,</text>
+  <text class="tm" x="696" y="348">buzzer, RGB LED</text>
+  <text class="tm" x="30" y="425">Red: + / 5V · Black: GND</text>
+</svg>

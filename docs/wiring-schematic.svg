@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 740" width="1100" height="740">
+<style>
+text{fill:#17201d;font-family:Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:14px}
+.chip{fill:#f3f6f4;stroke:#17201d;stroke-width:2}
+.mod{fill:#ffffff;stroke:#586661;stroke-width:1.5}
+text.b{font-weight:bold;font-size:15px}
+text.tm{fill:#586661;font-size:12.5px}
+text.pin{font-size:13.5px;fill:#0a6b57;font-weight:bold}
+text.port{font-size:13px;fill:#0a6b57}
+.w{stroke-width:2.5;fill:none;stroke-linecap:round}
+.ble{stroke:#2563c9}.mot{stroke:#b8620a}.us{stroke:#0e7f90}.srv{stroke:#8446b8}.fl{stroke:#b0275f}.pr{stroke:#1c8a4a}.bz{stroke:#b8620a}.rgb{stroke:#b0275f}.wt{stroke:#2563c9}
+.pos{stroke:#c62f26}.gnd{stroke:#17201d}
+.dot{fill:#17201d}
+.res{fill:#f3f6f4;stroke:#586661;stroke-width:1.2}
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+  <!-- UNO -->
+  <rect class="chip" x="440" y="40" width="220" height="640" rx="10"/>
+  <text class="b" x="550" y="72" text-anchor="middle">Arduino Uno</text>
+  <text class="tm" x="550" y="92" text-anchor="middle">+ sensor shield</text>
+
+  <!-- SOL: HC-06 -->
+  <rect class="mod" x="40" y="90" width="200" height="100" rx="8"/>
+  <text class="b" x="52" y="112">HC-06</text>
+  <text class="port" x="228" y="125" text-anchor="end">TXD</text>
+  <text class="port" x="228" y="155" text-anchor="end">RXD</text>
+  <text class="tm" x="52" y="180">RXD → 2k → GND</text>
+  <line class="w ble" x1="240" y1="120" x2="440" y2="120"/>
+  <line class="w ble" x1="240" y1="150" x2="440" y2="150"/>
+  <rect class="res" x="320" y="141" width="44" height="18" rx="3"/><text class="tm" x="342" y="154" text-anchor="middle">1k</text>
+  <circle class="dot" cx="440" cy="120" r="4"/><text class="pin" x="452" y="125">D2</text>
+  <circle class="dot" cx="440" cy="150" r="4"/><text class="pin" x="452" y="155">D3</text>
+
+  <!-- SOL: L298N -->
+  <rect class="mod" x="40" y="210" width="200" height="270" rx="8"/>
+  <text class="b" x="52" y="234">L298N</text>
+  <text class="port" x="228" y="265" text-anchor="end">ENA</text><text class="tm" x="52" y="265">left speed</text>
+  <text class="port" x="228" y="295" text-anchor="end">ENB</text><text class="tm" x="52" y="295">right speed</text>
+  <text class="port" x="228" y="325" text-anchor="end">IN1</text><text class="tm" x="52" y="325">left dir</text>
+  <text class="port" x="228" y="355" text-anchor="end">IN2</text><text class="tm" x="52" y="355">left dir</text>
+  <text class="port" x="228" y="385" text-anchor="end">IN3</text><text class="tm" x="52" y="385">right dir</text>
+  <text class="port" x="228" y="415" text-anchor="end">IN4</text><text class="tm" x="52" y="415">right dir</text>
+  <text class="tm" x="52" y="450">+12V ← battery (+)</text>
+  <text class="tm" x="52" y="468">GND ← battery (−), Uno GND</text>
+  <line class="w mot" x1="240" y1="260" x2="440" y2="260"/><circle class="dot" cx="440" cy="260" r="4"/><text class="pin" x="452" y="265">D5 (PWM)</text>
+  <line class="w mot" x1="240" y1="290" x2="440" y2="290"/><circle class="dot" cx="440" cy="290" r="4"/><text class="pin" x="452" y="295">D6 (PWM)</text>
+  <line class="w mot" x1="240" y1="320" x2="440" y2="320"/><circle class="dot" cx="440" cy="320" r="4"/><text class="pin" x="452" y="325">D7</text>
+  <line class="w mot" x1="240" y1="350" x2="440" y2="350"/><circle class="dot" cx="440" cy="350" r="4"/><text class="pin" x="452" y="355">D8</text>
+  <line class="w mot" x1="240" y1="380" x2="440" y2="380"/><circle class="dot" cx="440" cy="380" r="4"/><text class="pin" x="452" y="385">D9</text>
+  <line class="w mot" x1="240" y1="410" x2="440" y2="410"/><circle class="dot" cx="440" cy="410" r="4"/><text class="pin" x="452" y="415">D10</text>
+  <line class="w mot" x1="140" y1="480" x2="140" y2="500"/>
+  <rect class="mod" x="40" y="500" width="200" height="88" rx="8"/>
+  <line x1="40" y1="544" x2="240" y2="544" stroke="#d3dbd7" stroke-width="1.5"/>
+  <text class="tm" x="52" y="527">OUT1–OUT2 → left 2 motors</text>
+  <text class="tm" x="52" y="571">OUT3–OUT4 → right 2 motors</text>
+
+  <!-- SAĞ -->
+  <rect class="mod" x="860" y="100" width="200" height="40" rx="8"/>
+  <text class="port" x="872" y="125">DO</text><text class="b" x="925" y="125">Flame sensor</text>
+  <line class="w fl" x1="660" y1="120" x2="860" y2="120"/><circle class="dot" cx="660" cy="120" r="4"/><text class="pin" x="648" y="125" text-anchor="end">D4</text>
+
+  <rect class="mod" x="860" y="160" width="200" height="40" rx="8"/>
+  <text class="port" x="872" y="185">SIG</text><text class="b" x="925" y="185">Servo SG90</text>
+  <line class="w srv" x1="660" y1="180" x2="860" y2="180"/><circle class="dot" cx="660" cy="180" r="4"/><text class="pin" x="648" y="185" text-anchor="end">D11</text>
+
+  <rect class="mod" x="860" y="220" width="200" height="40" rx="8"/>
+  <text class="port" x="872" y="245">OUT</text><text class="b" x="925" y="245">PIR HC-SR501</text>
+  <line class="w pr" x1="660" y1="240" x2="860" y2="240"/><circle class="dot" cx="660" cy="240" r="4"/><text class="pin" x="648" y="245" text-anchor="end">D12</text>
+
+  <rect class="mod" x="860" y="280" width="200" height="40" rx="8"/>
+  <text class="port" x="872" y="305">I/O</text><text class="b" x="925" y="305">Active buzzer</text>
+  <line class="w bz" x1="660" y1="300" x2="860" y2="300"/><circle class="dot" cx="660" cy="300" r="4"/><text class="pin" x="648" y="305" text-anchor="end">D13</text>
+
+  <rect class="mod" x="860" y="335" width="200" height="80" rx="8"/>
+  <text class="port" x="872" y="365">Trig</text><text class="port" x="872" y="395">Echo</text><text class="b" x="945" y="385">HC-SR04</text>
+  <line class="w us" x1="660" y1="360" x2="860" y2="360"/><circle class="dot" cx="660" cy="360" r="4"/><text class="pin" x="648" y="365" text-anchor="end">A0</text>
+  <line class="w us" x1="660" y1="390" x2="860" y2="390"/><circle class="dot" cx="660" cy="390" r="4"/><text class="pin" x="648" y="395" text-anchor="end">A1</text>
+
+  <rect class="mod" x="860" y="425" width="200" height="100" rx="8"/>
+  <text class="port" x="872" y="455">R</text><text class="port" x="872" y="485">G</text><text class="port" x="872" y="515">B</text><text class="b" x="945" y="490">RGB LED</text>
+  <line class="w rgb" x1="660" y1="450" x2="860" y2="450"/><circle class="dot" cx="660" cy="450" r="4"/><text class="pin" x="648" y="455" text-anchor="end">A2</text>
+  <line class="w rgb" x1="660" y1="480" x2="860" y2="480"/><circle class="dot" cx="660" cy="480" r="4"/><text class="pin" x="648" y="485" text-anchor="end">A4</text>
+  <line class="w rgb" x1="660" y1="510" x2="860" y2="510"/><circle class="dot" cx="660" cy="510" r="4"/><text class="pin" x="648" y="515" text-anchor="end">A5</text>
+  <rect class="res" x="730" y="441" width="60" height="18" rx="3"/><text class="tm" x="760" y="454" text-anchor="middle">220Ω</text>
+  <rect class="res" x="730" y="471" width="60" height="18" rx="3"/><text class="tm" x="760" y="484" text-anchor="middle">220Ω</text>
+  <rect class="res" x="730" y="501" width="60" height="18" rx="3"/><text class="tm" x="760" y="514" text-anchor="middle">220Ω</text>
+  <text class="tm" x="860" y="546">common (longest) leg → GND</text>
+
+  <rect class="mod" x="860" y="580" width="200" height="40" rx="8"/>
+  <text class="port" x="872" y="605">S</text><text class="b" x="925" y="605">Water sensor</text>
+  <line class="w wt" x1="660" y1="600" x2="860" y2="600"/><circle class="dot" cx="660" cy="600" r="4"/><text class="pin" x="648" y="605" text-anchor="end">A3</text>
+
+  <text class="tm" x="550" y="708" text-anchor="middle">Every module: VCC → 5V, GND → GND (not drawn).</text>
+  <text class="tm" x="550" y="728" text-anchor="middle">Pin order is not the physical order.</text>
+</svg>
